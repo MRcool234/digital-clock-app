@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 1.75rem;
+  background-image: url(ocean.jpg);
+  background-size: cover;
+}
+
+.container {
+  display: block;
+  position: relative;
+  top: 280px;
+  width: 95%;
+  height: 4.75rem;
+  border: none;
+  border-radius: 20px;
+  margin: 0 auto;
+  text-align: center;
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+}
+
+h1 {
+  color: #001f3d;
+}
